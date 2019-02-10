@@ -3,7 +3,7 @@
 创建VM实例時使用Debian GNU/Linux 9 (stretch)
 
 ****1**.** sudo -i
-(最前面显示root@xxxx)
+(获取root权限，最前面会显示root@xxxx)
 
 ****2**.** wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh && chmod +x shadowsocksR.sh
 
