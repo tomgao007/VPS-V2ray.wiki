@@ -22,3 +22,16 @@
 点击“添加新规则”，然后按照一下这个设置好。这样 SSR 设置任何端口都可以使用。并且后续不需要再来防火墙规则做设置了。
 
 2018-03-28 12 52 20
+
+----------------------------------------------
+各平台所用软件下载地址:
+
+MAC - https://github.com/qinyuhang/ShadowsocksX-NG-R/releases (下载最新版)
+
+Windows - https://github.com/shadowsocksrr/shadowsocksr-csharp/releases (下载最新版)
+
+一定要新建一个文件夹因为它会生成几个文件，然后把4.0的拖入
+
+双击运行-屏幕右下角小飞机右键-服务器-编辑服务器-服务器IP 服务器端口号 密码 加密 协议 混淆 这几项一个都不能错。MAC也一样
+
+安卓 SSR客户端 点击下载地址 https://github.com/shadowsocksr-backup/shadowsocksr-android/releases/download/3.4.0.8/shadowsocksr-release.apk
