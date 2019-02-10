@@ -1,6 +1,6 @@
 进入谷歌云平台GCP: Google Cloud Platform - https://console.cloud.google.com
 
-创建VM实例時使用Debian GNU/Linux 9 (stretch)
+创建VM实例時，使用Debian GNU/Linux 9 (stretch)
 
 ****1**.** sudo -i
 (获取root权限，最前面会显示root@xxxx)
