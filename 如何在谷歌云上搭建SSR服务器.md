@@ -34,4 +34,4 @@ Windows - https://github.com/shadowsocksrr/shadowsocksr-csharp/releases (下载�
 
 双击运行-屏幕右下角小飞机右键-服务器-编辑服务器-服务器IP 服务器端口号 密码 加密 协议 混淆 这几项一个都不能错。MAC也一样
 
-安卓SSR安装包 - https://github.com/shadowsocksr-backup/shadowsocksr-android/releases/download/3.4.0.8/shadowsocksr-release.apk
+安卓SSR安装包 - https://github.com/shadowsocksrr/shadowsocksr-android/releases
