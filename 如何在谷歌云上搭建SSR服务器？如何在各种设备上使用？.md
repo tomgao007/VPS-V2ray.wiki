@@ -2,7 +2,7 @@ Welcome to the VPS-SSR wiki!
 
 ----------------------------------------------
 
-** 1. 如何在谷歌云上搭建SSR服务器？**
+**1. 如何在谷歌云上搭建SSR服务器？**
 
 进入谷歌云平台GCP: Google Cloud Platform - https://console.cloud.google.com
 
