@@ -90,3 +90,5 @@ Protocol: SOCKS5, Server: 127.0.0.1, Port: 1080
 PROFILES/ auto switch/ Rule List Config
 Rule List Format选择AutoProxy
 
+----------------------------------------------
+**Enjoy it!**
