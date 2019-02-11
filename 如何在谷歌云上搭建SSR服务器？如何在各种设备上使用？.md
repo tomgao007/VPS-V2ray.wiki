@@ -43,3 +43,32 @@ Windows - https://github.com/shadowsocksrr/shadowsocksr-csharp/releases (下载�
 双击运行-屏幕右下角小飞机右键-服务器-编辑服务器-服务器IP 服务器端口号 密码 加密 协议 混淆 这几项一个都不能错。MAC也一样
 
 安卓SSR安装包 - https://github.com/shadowsocksrr/shadowsocksr-android/releases
+
+----------------------------------------------
+**3. 在Ubuntu上如何使用？**
+
+sudo apt-get install git python-m2crypto libsodium23
+
+cd Downloads
+
+git clone https://github.com/shadowsocksrr/shadowsocksr.git
+
+cd shadowsocksr
+
+bash initcfg.sh
+
+vi user-config.json （也可以在Downloads/shadowsocksr文件下双击打开user-config.json文件）
+
+更新server, server port, local address, local port, password,
+method, protocol, protocol_param, obfs, obfs_param, 
+
+cd shadowsocks
+
+sudo python local.py -c ..user-config.json -d start
+
+出现以下信息的话，证明已经成功开启
+
+IPv6 support
+××××-××-×× ××:××:×× INFO     util.py:85 loading libcrypto from libcrypto.so.1.1
+started
+
