@@ -76,3 +76,16 @@ started
 
 Preferences/ Network Proxy/ Manual proxy configuration/ SOCKS Host: 127.0.0.1, Port: 1080/ SOCKS v5/ 勾选 Proxy DNS when using SOCKS v5/ OK
 
+**Chrome客户端设置**
+
+1. 下载SwitchyOmega插件
+URL - https://github.com/FelisCatus/SwitchyOmega/releases
+选择SwitchyOmega_Chromium.crx下载
+
+2. 下载完成后，打开谷歌浏览器。将下载好的SwitchyOmega_Chromium.crx文件直接拖拽至谷歌浏览器
+PROFILES/ proxy/ Proxy servers
+Protocol: SOCKS5, Server: 127.0.0.1, Port: 1080
+
+PROFILES/ auto switch/ Rule List Config
+Rule List Format选择AutoProxy
+
