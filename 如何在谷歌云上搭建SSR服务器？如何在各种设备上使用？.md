@@ -24,6 +24,8 @@
 <img alt="2018-03-28 12 52 20" width="491" src="https://user-images.githubusercontent.com/34980980/38017949-234a1e70-32a6-11e8-823f-9242466d87b7.png">
 
 ----------------------------------------------
+**# 如何在各种设备上使用？**
+
 各平台所用软件下载地址:
 
 MAC - https://github.com/qinyuhang/ShadowsocksX-NG-R/releases (下载最新版)
