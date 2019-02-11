@@ -82,7 +82,8 @@ Preferences/ Network Proxy/ Manual proxy configuration/ SOCKS Host: 127.0.0.1, P
 URL - https://github.com/FelisCatus/SwitchyOmega/releases
 选择SwitchyOmega_Chromium.crx下载
 
-2. 下载完成后，打开谷歌浏览器。将下载好的SwitchyOmega_Chromium.crx文件直接拖拽至谷歌浏览器
+2. 下载完成后，打开Chrome浏览器。将下载好的SwitchyOmega_Chromium.crx文件直接拖拽至谷歌浏览器
+
 PROFILES/ proxy/ Proxy servers
 Protocol: SOCKS5, Server: 127.0.0.1, Port: 1080
 
