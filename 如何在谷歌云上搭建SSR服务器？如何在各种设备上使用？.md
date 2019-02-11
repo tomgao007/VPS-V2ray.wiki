@@ -72,3 +72,7 @@ IPv6 support
 ××××-××-×× ××:××:×× INFO     util.py:85 loading libcrypto from libcrypto.so.1.1
 started
 
+**火狐客户端设置**
+
+Preferences/ Network Proxy/ Manual proxy configuration/ SOCKS Host: 127.0.0.1, Port: 1080/ SOCKS v5/ 勾选 Proxy DNS when using SOCKS v5/ OK
+
