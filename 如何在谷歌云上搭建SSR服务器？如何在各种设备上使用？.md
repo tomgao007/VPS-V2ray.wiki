@@ -6,14 +6,34 @@ Welcome to the VPS-SSR wiki!
 
 进入谷歌云平台GCP: Google Cloud Platform - https://console.cloud.google.com
 
-创建VM实例時，使用Debian GNU/Linux 9 (stretch)
+Navigation Menu/ Compute Engine/ VM instance
+
+创建VM
+
+Region: 
+
+Machine Type: 1 vCPU
+
+Boot Disk: Debian GNU/Linux 9 (stretch) 或者 Ubuntu 14.04 LTS
+
+Firewall: 勾选Allow HTTP traffic & Allow HTTPS traffic
+
+创建
+
+SSH/ Open in browser window 
 
 ****1**.** sudo -i
 (获取root权限，最前面会显示root@xxxx)
 
-****2**.** wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh && chmod +x shadowsocksR.sh
+****2**.** wget -N --no-check-certificate https://raw.githubusercontent.com/FunctionClub/YankeeBBR/master/bbr.sh && bash bbr.sh install
 
-****3.**** ./shadowsocksR.sh
+****3.**** bash bbr.sh start
+
+****4.**** sudo -i
+
+****5.**** wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh && chmod +x shadowsocksR.sh
+
+****6.**** ./shadowsocksR.sh
 
 输入shadowsocks密码
 
@@ -21,7 +41,7 @@ Welcome to the VPS-SSR wiki!
 
 其他一路回车（也可自行选择混淆协议）
 
-在最后出现红底数据以后
+在最后出现红底数据以后，将其复制保存（切记）
 
 **4.** 谷歌云防火墙规则添加 （位置在谷歌云/VPC网络/防火墙规则）
 
