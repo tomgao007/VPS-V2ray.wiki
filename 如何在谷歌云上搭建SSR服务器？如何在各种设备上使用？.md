@@ -27,9 +27,9 @@ SSH/ Open in browser window
 
 ****2**.** wget -N --no-check-certificate https://raw.githubusercontent.com/FunctionClub/YankeeBBR/master/bbr.sh && bash bbr.sh install
 
-****3.**** bash bbr.sh start
+****3.**** sudo -i
 
-****4.**** sudo -i
+****4.**** bash bbr.sh start
 
 ****5.**** wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh && chmod +x shadowsocksR.sh
 
