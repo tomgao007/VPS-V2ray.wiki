@@ -6,6 +6,7 @@ https://www.youtube.com/watch?v=u31xu0w6dEs&list=PL3qenf1lnYGUiwT9BPAtDR0PxtLsze
 
 ### Xshell:
 New/Name,Host:复制公共 IP 地址/PW
+
 sudo -i
 bash <(curl -s -L https://git.io/v2ray.sh)
 
