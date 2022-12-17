@@ -25,31 +25,15 @@ SSH/ Open in browser window
 ****1**.** sudo -i
 (获取root权限，最前面会显示root@xxxx)
 
-****2**.** wget -N --no-check-certificate https://raw.githubusercontent.com/FunctionClub/YankeeBBR/master/bbr.sh && bash bbr.sh install
-
-****3.**** sudo -i
-
-****4.**** bash bbr.sh start
-
-****5.**** wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh && chmod +x shadowsocksR.sh
-
-****6.**** ./shadowsocksR.sh
-
-输入shadowsocks密码
-
-输入端口号
-
-其他一路回车（也可自行选择混淆协议）
-
-在最后出现红底数据以后，将其复制保存（切记）
+****2**.** bash <(curl -s -L https://git.io/v2ray.sh)
 
 **4.** 谷歌云防火墙规则添加 （位置在谷歌云/VPC网络/防火墙规则）
 
-点击“添加新规则”，然后按照以下图片设置好。这样 SSR 设置任何端口都可以使用。并且后续不需要再来防火墙规则做设置了。
-注意：要同时创建相应的出站规则
-
-<img alt="2018-03-28 12 52 20" width="491" src="https://user-images.githubusercontent.com/34980980/38017949-234a1e70-32a6-11e8-823f-9242466d87b7.png">
-
+点击“添加新规则”，添加出、入站规则：（其他无用规则可删掉）
+入站=Ingress，出站=Egress
+Targets: All instances in the network
+Source IPv4 Ranges: 0.0.0.0/0 
+Protocols and ports: Allow all
 ----------------------------------------------
 **2. 如何在各种设备上使用？**
 
