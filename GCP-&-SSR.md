@@ -28,12 +28,11 @@ SSH/ Open in browser window
 ****2**.** bash <(curl -s -L https://git.io/v2ray.sh)
 
 ****4**.** 谷歌云防火墙规则添加 （位置在谷歌云/VPC网络/防火墙规则）
-
-****** 点击“添加新规则”，添加出、入站规则：（其他无用规则可删掉）
-****** 入站=Ingress，出站=Egress
-****** Targets: All instances in the network
-****** Source IPv4 Ranges: 0.0.0.0/0 
-****** Protocols and ports: Allow all
+> > > 点击“添加新规则”，添加出、入站规则：（其他无用规则可删掉）
+> > > 入站=Ingress，出站=Egress
+> > > Targets: All instances in the network
+> > > Source IPv4 Ranges: 0.0.0.0/0 
+> > > Protocols and ports: Allow all
 ----------------------------------------------
 **2. 如何在各种设备上使用？**
 
