@@ -21,6 +21,6 @@ wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-
 
 2/1/7/一路回车/ 
 
-调取命令：vasma
+### WARP分流
 
-WARP分流
+调取命令：vasma / 11/1/2/ openai.com,netflix.com
