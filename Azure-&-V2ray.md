@@ -28,3 +28,4 @@ wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-
 ### Q&A
 
 若V2ray连接服务器后无法上网，建议时间同步服务器NTP改为：ntp1.aliyun.com~ntp7.aliyun.com任选一个即可。
+右下角Adjust Date and Time/ Additional Clocks/ Internet Time/ Change Setting/ Server: ntp1.aliyun.com/ update now/ OK
