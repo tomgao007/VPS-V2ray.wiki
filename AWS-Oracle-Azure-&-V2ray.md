@@ -19,7 +19,9 @@
 # SSH端脚本：
 1. sudo -i
 1. bash <(curl -s -L https://git.io/v2ray.sh)
-1. Reality脚本安装：wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-a/v2ray-agent/master/install.sh" && chmod 700 /root/install.sh && /root/install.sh     2/1/7/一路回车/ 
+1. Reality脚本安装：
+   1. wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-a/v2ray-agent/master/install.sh" && chmod 700 /root/install.sh && /root/install.sh
+   1. 2/1/7/一路回车/ 
    1. WARP分流 - 调取命令：vasma / 11/1/2/ openai.com,netflix.com
 
 # Q&A
