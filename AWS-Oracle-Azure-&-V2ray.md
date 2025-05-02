@@ -1,11 +1,9 @@
-https://www.youtube.com/watch?v=u31xu0w6dEs&list=PL3qenf1lnYGUiwT9BPAtDR0PxtLsze3yL&index=2
-
 # Azure:
-主页/虚拟机/创建/Azure虚拟机:资源组，虚拟机名称，区域，映像，大小-Standard_B1s-1 vcpu、1GiB 内存，密码，选择入站端口-勾选HTTP(80)&HTTP(443)/查看+创建/创建
-
-转到资源/复制公共 IP 地址、点击公共 IP 地址改为静态；
-
-网络-入站端口规则/添加入站端口规则/目标端口范围*;优先级100/添加；出站端口规则/添加出站端口规则/目标端口范围*;优先级100/添加
+1. > 视频教程 - https://www.youtube.com/watch?v=u31xu0w6dEs&list=PL3qenf1lnYGUiwT9BPAtDR0PxtLsze3yL&index=2
+1. > 操作步骤：
+1. > > 主页/虚拟机/创建/Azure虚拟机:资源组，虚拟机名称，区域，映像，大小-Standard_B1s-1 vcpu、1GiB 内存，密码，选择入站端口-勾选HTTP(80)&HTTP(443)/查看+创建/创建
+1. > > 转到资源/复制公共 IP 地址、点击公共 IP 地址改为静态；
+1. > > 网络-入站端口规则/添加入站端口规则/目标端口范围*;优先级100/添加；出站端口规则/添加出站端口规则/目标端口范围*;优先级100/添加
 
 # Xshell:
 New/Name,Host:复制公共 IP 地址/PW
