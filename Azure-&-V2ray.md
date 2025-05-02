@@ -10,11 +10,13 @@ https://www.youtube.com/watch?v=u31xu0w6dEs&list=PL3qenf1lnYGUiwT9BPAtDR0PxtLsze
 ### Xshell:
 New/Name,Host:复制公共 IP 地址/PW
 
+### Oracle:
+1. 创建Instance, Putty连接SSH, 搭建VPS。
+1. 之后回到Oracle Cloud添加出入站规则：Instance details/Virtual cloud network/Security Lists/Security Rules/Ingress (and Egress) Rule/Source CIDR: 0.0.0.0/0  / Destination Port Range: 必填
+
 sudo -i
 
 bash <(curl -s -L https://git.io/v2ray.sh)
-
-### Kitsunebi:
 
 ### Reality脚本安装：
 wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-a/v2ray-agent/master/install.sh" && chmod 700 /root/install.sh && /root/install.sh
@@ -27,5 +29,6 @@ wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-
 
 ### Q&A
 
-若V2ray连接服务器后无法上网，建议时间同步服务器NTP改为：ntp1.aliyun.com~ntp7.aliyun.com任选一个即可。
-右下角Adjust Date and Time/ Additional Clocks/ Internet Time/ Change Setting/ Server: ntp1.aliyun.com/ update now/ OK
+1. 若V2ray连接服务器后无法上网，建议时间同步服务器NTP改为：ntp1.aliyun.com~ntp7.aliyun.com任选一个即可。
+   右下角Adjust Date and Time/ Additional Clocks/ Internet Time/ Change Setting/ Server: ntp1.aliyun.com/ update now/ OK
+2. 常用安卓客户端：V2rayNG, Kitsunebi, Surfboard
