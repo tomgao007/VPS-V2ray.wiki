@@ -22,11 +22,9 @@
 1. Reality脚本安装：
    1. wget -P /root -N --no-check-certificate "https://raw.githubusercontent.com/mack-a/v2ray-agent/master/install.sh" && chmod 700 /root/install.sh && /root/install.sh
    1. 2/1/7/一路回车/ 
-
    1. WARP分流 - 调取命令：vasma / 11/1/2/ openai.com,netflix.com
 
 # Q&A
-
 1. 若V2ray连接服务器后无法上网，建议时间同步服务器NTP改为：ntp1.aliyun.com~ntp7.aliyun.com任选一个即可。
    右下角Adjust Date and Time/ Additional Clocks/ Internet Time/ Change Setting/ Server: ntp1.aliyun.com/ update now/ OK
 2. 常用安卓客户端：V2rayNG, Kitsunebi, Surfboard
